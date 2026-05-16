@@ -11,6 +11,7 @@ mod selectors;
 pub mod server;
 mod side_effects;
 mod sources;
+pub mod token_economics;
 
 pub use for_you_server::ForYouFeedServer;
 pub use scored_posts_server::ScoredPostsServer;
